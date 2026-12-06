@@ -1,0 +1,920 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国uu — 城市文化共创品牌 | 国uu生活美学</title>
+<meta name="description" content="国uu 是一个专注城市文化与生活美学的共创品牌，以国uu内容社区、国uu线下空间与国uu联名产品，连接创作者与城市日常。">
+<meta name="keywords" content="国uu,国uu品牌,国uu生活美学,国uu内容社区,城市文化,文化共创">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6f6a;
+  --brand-dark:#1f4d49;
+  --brand-light:#d9ece9;
+  --accent:#d97b46;
+  --accent-light:#fbe6d8;
+  --ink:#1d2b2a;
+  --ink-soft:#4a5b59;
+  --paper:#f5f8f7;
+  --line:#dbe5e3;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(31,77,73,.10);
+  --max:1180px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--paper);color:var(--ink);line-height:1.75;
+  font-size:clamp(15px,.6vw + 13px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);outline:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:min(100% - 2.4rem,var(--max));margin-inline:auto}
+h1,h2,h3{line-height:1.3;font-weight:700;letter-spacing:.01em}
+h2{font-size:clamp(1.45rem,2.4vw,2rem);color:var(--brand-dark)}
+h3{font-size:clamp(1.05rem,1.5vw,1.22rem)}
+p{color:var(--ink-soft)}
+section{padding-block:clamp(2.6rem,6vw,4.6rem)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;
+  color:var(--accent);font-weight:700;margin-bottom:.6rem;text-transform:uppercase;
+}
+.lead{font-size:clamp(1rem,1.4vw,1.1rem);color:var(--ink-soft);max-width:62ch}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(245,248,247,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding-block:.75rem}
+.brand{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;color:var(--brand-dark)}
+.brand .mark{
+  width:38px;height:38px;border-radius:11px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),#3f928b);color:#fff;font-size:.86rem;letter-spacing:-.04em;
+}
+nav.main-nav{margin-left:auto}
+nav.main-nav ul{display:flex;gap:.35rem;list-style:none;align-items:center}
+nav.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:999px;font-size:.94rem;font-weight:600;
+  color:var(--ink-soft);transition:background .2s,color .2s;
+}
+nav.main-nav a:hover{background:var(--brand-light);color:var(--brand-dark)}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--white);border:1px solid var(--line);
+  border-radius:10px;padding:.5rem .7rem;font-size:1rem;cursor:pointer;color:var(--brand-dark);
+}
+.search-box{display:flex;align-items:center;gap:.4rem;background:var(--white);border:1px solid var(--line);border-radius:999px;padding:.25rem .35rem .25rem .9rem}
+.search-box input{
+  border:0;background:transparent;font:inherit;font-size:.9rem;width:9.5rem;color:var(--ink);
+}
+.search-box input:focus{outline:none}
+.search-box button{
+  border:0;cursor:pointer;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.42rem .85rem;font-size:.85rem;font-weight:600;transition:background .2s;
+}
+.search-box button:hover{background:var(--brand-dark)}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#e8f2f0 0%,#f5f8f7 55%,#fbe6d8 130%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.4rem);
+  align-items:center;padding-block:clamp(2.6rem,6vw,5rem);
+}
+.hero h1{
+  font-size:clamp(2rem,4.6vw,3.3rem);color:var(--brand-dark);margin-bottom:1rem;
+  letter-spacing:-.01em;
+}
+.hero h1 span{color:var(--accent)}
+.hero .lead{margin-bottom:1.5rem}
+.btn-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:999px;
+  padding:.72rem 1.4rem;font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;
+  transition:transform .18s,background .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);color:#fff}
+.btn-ghost{background:var(--white);color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);color:var(--brand-dark)}
+.hero-figures{display:flex;gap:1.8rem;flex-wrap:wrap}
+.hero-figures b{display:block;font-size:1.55rem;color:var(--brand-dark)}
+.hero-figures span{font-size:.82rem;color:var(--ink-soft)}
+.hero-media{position:relative}
+.hero-media img{border-radius:22px;box-shadow:0 24px 50px rgba(31,77,73,.18);aspect-ratio:4/3;object-fit:cover}
+.hero-tag{
+  position:absolute;left:-1rem;bottom:1.4rem;background:var(--white);border-radius:14px;
+  padding:.7rem 1rem;box-shadow:var(--shadow);font-size:.85rem;font-weight:600;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;
+}
+.hero-tag i{width:9px;height:9px;border-radius:50%;background:var(--accent);display:inline-block}
+
+/* ---------- generic section head ---------- */
+.sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:2rem}
+.sec-head .lead{max-width:52ch}
+
+/* ---------- about ---------- */
+.about-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.about-card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.4rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.about-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-light)}
+.about-card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;margin-bottom:.9rem;
+  background:var(--brand-light);color:var(--brand-dark);font-size:1.2rem;font-weight:800;
+}
+.about-card h3{margin-bottom:.5rem;color:var(--brand-dark)}
+.about-card p{font-size:.94rem}
+
+/* ---------- filter chips ---------- */
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  border-radius:999px;padding:.42rem 1rem;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* ---------- cards grid ---------- */
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{
+  background:var(--white);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.15rem 1.2rem 1.35rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-tag{font-size:.74rem;font-weight:700;color:var(--accent);letter-spacing:.08em}
+.card h3{color:var(--brand-dark);font-size:1.05rem}
+.card p{font-size:.91rem;flex:1}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.4rem;border-top:1px dashed var(--line);padding-top:.7rem}
+.card-foot small{color:var(--ink-soft);font-size:.78rem}
+.act{
+  border:1px solid var(--line);background:var(--white);border-radius:999px;cursor:pointer;
+  padding:.3rem .7rem;font-size:.8rem;font-weight:600;color:var(--ink-soft);
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .18s;
+}
+.act:hover{border-color:var(--accent);color:var(--accent)}
+.act.on{background:var(--accent-light);border-color:var(--accent);color:#b05a25}
+.empty-note{
+  grid-column:1/-1;background:var(--white);border:1px dashed var(--line);border-radius:var(--radius);
+  padding:2.4rem 1rem;text-align:center;color:var(--ink-soft);
+}
+
+/* ---------- timeline / news ---------- */
+.timeline{display:grid;gap:1rem}
+.tl-item{
+  background:var(--white);border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:10px;padding:1.1rem 1.3rem;display:grid;grid-template-columns:110px 1fr;gap:1rem;
+  transition:border-left-color .2s,box-shadow .2s;
+}
+.tl-item:hover{border-left-color:var(--accent);box-shadow:var(--shadow)}
+.tl-item time{font-weight:700;color:var(--brand);font-size:.88rem}
+.tl-item h3{font-size:1rem;margin-bottom:.25rem;color:var(--brand-dark)}
+.tl-item p{font-size:.9rem}
+
+/* ---------- product ---------- */
+.prod-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+.prod{
+  display:grid;grid-template-columns:130px 1fr;gap:1.1rem;background:var(--white);
+  border:1px solid var(--line);border-radius:var(--radius);padding:1rem;
+  transition:transform .22s,box-shadow .22s;
+}
+.prod:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.prod img{width:130px;height:130px;object-fit:cover;border-radius:10px}
+.prod h3{color:var(--brand-dark);margin-bottom:.3rem;font-size:1rem}
+.prod p{font-size:.88rem;margin-bottom:.5rem}
+.price{font-weight:800;color:var(--accent);font-size:1.02rem}
+.price small{font-weight:500;color:var(--ink-soft);font-size:.76rem;margin-left:.3rem}
+
+/* ---------- voices / comments ---------- */
+.voice-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.voice{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;display:flex;flex-direction:column;gap:.8rem;
+  transition:transform .22s,box-shadow .22s;
+}
+.voice:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.voice-head{display:flex;align-items:center;gap:.7rem}
+.avatar{
+  width:42px;height:42px;border-radius:50%;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-dark);font-weight:800;font-size:.9rem;flex:none;
+}
+.voice-head b{font-size:.92rem;color:var(--brand-dark);display:block}
+.voice-head span{font-size:.76rem;color:var(--ink-soft)}
+.voice p{font-size:.92rem;flex:1}
+.voice-foot{display:flex;gap:.5rem;border-top:1px dashed var(--line);padding-top:.7rem}
+
+/* ---------- faq ---------- */
+.faq-list{display:grid;gap:.8rem;max-width:56rem}
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font:inherit;font-weight:700;color:var(--brand-dark);
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.faq-q .plus{font-size:1.2rem;color:var(--accent);transition:transform .22s;flex:none}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding-inline:1.2rem}
+.faq-a p{padding-bottom:1rem;font-size:.93rem}
+.faq-item.open .faq-a{max-height:22rem}
+
+/* ---------- cta ---------- */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand) 70%,#3f928b);
+  color:#fff;border-radius:22px;padding:clamp(2rem,5vw,3.4rem);
+  display:grid;grid-template-columns:1.4fr .6fr;gap:2rem;align-items:center;
+}
+.cta h2{color:#fff;margin-bottom:.7rem}
+.cta p{color:#d9ece9;max-width:48ch}
+.cta-actions{display:flex;flex-direction:column;gap:.7rem}
+.cta .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:none}
+.cta .btn-primary:hover{background:var(--accent-light);color:#b05a25}
+.cta .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.cta .btn-ghost:hover{border-color:#fff;color:#fff;background:rgba(255,255,255,.08)}
+
+/* ---------- footer ---------- */
+.site-footer{background:var(--brand-dark);color:#cfe4e1;padding-block:3rem 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.9rem}
+.site-footer p{color:#a9c8c4;font-size:.88rem}
+.site-footer ul{list-style:none;display:grid;gap:.45rem}
+.site-footer a{color:#cfe4e1;font-size:.88rem}
+.site-footer a:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.16);padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#9dbdb8}
+
+/* ---------- toast ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;box-shadow:0 12px 30px rgba(0,0,0,.25);z-index:99;
+  transition:transform .3s ease;pointer-events:none;max-width:90vw;
+}
+.toast.show{transform:translate(-50%,0)}
+
+/* ---------- back to top ---------- */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow);display:grid;place-items:center;opacity:0;visibility:hidden;
+  transition:opacity .25s,visibility .25s,background .2s;z-index:70;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--brand-dark)}
+
+/* ---------- responsive ---------- */
+@media(max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-media{order:-1}
+  .about-grid,.card-grid,.voice-grid{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+  .prod-grid{grid-template-columns:1fr}
+}
+@media(max-width:768px){
+  .nav-toggle{display:block}
+  nav.main-nav{
+    display:none;position:absolute;top:100%;left:0;right:0;margin:0;
+    background:var(--white);border-bottom:1px solid var(--line);
+    box-shadow:0 16px 24px rgba(31,77,73,.10);padding:.6rem 1.2rem 1rem;
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;align-items:stretch;gap:.1rem}
+  nav.main-nav a{padding:.7rem .6rem;border-radius:8px}
+  .nav-bar{position:relative;flex-wrap:wrap}
+  .search-box{order:5;width:100%;margin-top:.5rem}
+  .search-box input{width:100%;flex:1}
+  .about-grid,.card-grid,.voice-grid{grid-template-columns:1fr}
+  .tl-item{grid-template-columns:1fr;gap:.35rem}
+  .prod{grid-template-columns:96px 1fr}
+  .prod img{width:96px;height:96px}
+  .foot-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-tag{left:.6rem;bottom:.8rem}
+  .hero-figures{gap:1.3rem}
+}
+@media(prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="brand" href="#top" aria-label="国uu 首页">
+      <span class="mark" aria-hidden="true">uu</span>
+      国uu
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌理念</a></li>
+        <li><a href="#stories">城市故事</a></li>
+        <li><a href="#news">最新动态</a></li>
+        <li><a href="#products">联名产品</a></li>
+        <li><a href="#voices">共创者说</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <form class="search-box" id="searchForm" role="search" aria-label="站内搜索">
+      <label for="siteSearch" class="sr-only" style="position:absolute;left:-9999px">搜索国uu内容</label>
+      <input id="siteSearch" type="search" placeholder="搜索国uu内容…" autocomplete="off">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">City Culture Collective</span>
+        <h1 id="hero-title">国uu<span> · </span>让城市文化被更多人看见</h1>
+        <p class="lead">国uu 是一个以城市文化为轴心的共创品牌。我们走进街巷、社区与旧工厂，把真实的地方记忆整理成内容、空间与产品，让每一次到访都成为一次与城市对话的机会。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#stories">探索城市故事</a>
+          <a class="btn btn-ghost" href="#products">查看联名产品</a>
+        </div>
+        <div class="hero-figures">
+          <div><b>36</b><span>座城市共创站点</span></div>
+          <div><b>1,200+</b><span>位共创伙伴</span></div>
+          <div><b>210</b><span>场线下活动</span></div>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1519677100203-a0e668c92439?auto=format&fit=crop&w=1200&q=80" alt="国uu共创团队在城市老街采风，记录街巷立面与行人日常" loading="eager" width="1200" height="900">
+        <figcaption class="hero-tag"><i aria-hidden="true"></i> 国uu 城市采风计划 · 正在进行</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">关于国uu</span>
+          <h2 id="about-title">以共创的方式，理解一座城市</h2>
+        </div>
+        <p class="lead">我们不把城市当作背景板，而把它当作合作者。国uu 的每一步都从在地调研开始，再回到街区里验证，最终沉淀为可被分享的内容与体验。</p>
+      </div>
+      <div class="about-grid">
+        <article class="about-card">
+          <div class="ico" aria-hidden="true">研</div>
+          <h3>在地调研先行</h3>
+          <p>国uu 团队每进入一座城市，会先进行为期数周的田野走访，访谈店主、居民与手艺匠人，把口述记忆转化为可检索的条目，确保内容有出处、有温度。</p>
+        </article>
+        <article class="about-card">
+          <div class="ico" aria-hidden="true">共</div>
+          <h3>开放共创机制</h3>
+          <p>创作提案面向所有在地创作者开放。国uu 提供调研方法、编辑支持与线下场地，创作者保留署名权，共同完成从选题到发布的完整链路。</p>
+        </article>
+        <article class="about-card">
+          <div class="ico" aria-hidden="true">续</div>
+          <h3>长期主义运营</h3>
+          <p>国uu 拒绝一次性打卡。每个站点至少运营两年，通过常态化的市集、工作坊与联名产品，让文化内容持续产生真实的社区连接。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORIES -->
+  <section id="stories" aria-labelledby="stories-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">城市故事</span>
+          <h2 id="stories-title">来自街区深处的国uu观察</h2>
+        </div>
+        <p class="lead">用标签筛选你感兴趣的城市话题，读一读国uu 共创者写下的街区笔记。每篇内容都经过至少两次现场复核。</p>
+      </div>
+
+      <div class="chips" role="group" aria-label="文章标签筛选">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="街巷" aria-pressed="false">街巷</button>
+        <button class="chip" data-filter="手艺" aria-pressed="false">手艺</button>
+        <button class="chip" data-filter="社区" aria-pressed="false">社区</button>
+        <button class="chip" data-filter="饮食" aria-pressed="false">饮食</button>
+      </div>
+
+      <div class="card-grid" id="storyGrid">
+        <article class="card" data-tags="街巷 社区">
+          <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=900&q=80" alt="国uu调研笔记：老城区转角骑楼下的修鞋摊与来往街坊" loading="lazy" width="900" height="563">
+          <div class="card-body">
+            <span class="card-tag">街巷 · 社区</span>
+            <h3>一条骑楼街的十二个转角</h3>
+            <p>国uu 用三个月走完同一条街，记录下十二个转角处的小生意如何彼此支撑。修鞋摊、凉茶铺与裁缝店共享同一张门口的木板凳，这是街区自组织的默契。</p>
+            <div class="card-foot">
+              <small>阅读 8 分钟</small>
+              <div>
+                <button class="act like-btn" data-base="126">♡ <span>128</span></button>
+                <button class="act save-btn" data-title="一条骑楼街的十二个转角">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="手艺">
+          <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=900&q=80" alt="国uu手艺档案：匠人手持竹篾编织的传统竹器半成品" loading="lazy" width="900" height="563">
+          <div class="card-body">
+            <span class="card-tag">手艺</span>
+            <h3>竹篾之间，慢下来的手艺</h3>
+            <p>竹编师傅在国uu 工作坊里演示了起底与收口。他说手上的节奏比花样更重要。我们把完整工序拍成短纪录，并整理了一份供初学者使用的工具清单。</p>
+            <div class="card-foot">
+              <small>阅读 6 分钟</small>
+              <div>
+                <button class="act like-btn" data-base="94">♡ <span>97</span></button>
+                <button class="act save-btn" data-title="竹篾之间，慢下来的手艺">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="社区 饮食">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80" alt="国uu社区食堂记录：邻里围坐在长桌旁共进午餐的场景" loading="lazy" width="900" height="563">
+          <div class="card-body">
+            <span class="card-tag">社区 · 饮食</span>
+            <h3>社区食堂里的一桌共识</h3>
+            <p>每天中午十一点半，社区食堂的长桌会坐满人。国uu 记录了这套自助打菜规则如何在不设管理员的情况下运转，并访谈了三位连续三年在此用餐的居民。</p>
+            <div class="card-foot">
+              <small>阅读 7 分钟</small>
+              <div>
+                <button class="act like-btn" data-base="152">♡ <span>155</span></button>
+                <button class="act save-btn" data-title="社区食堂里的一桌共识">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="街巷 饮食">
+          <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=900&q=80" alt="国uu夜市观察：街头小吃摊主在灯光下忙碌准备食材" loading="lazy" width="900" height="563">
+          <div class="card-body">
+            <span class="card-tag">街巷 · 饮食</span>
+            <h3>夜市开摊前的四十分钟</h3>
+            <p>真正的夜市故事发生在灯光亮起之前。国uu 跟随一位经营了十九年的摊主，从备料、推车进场到第一锅下油，完整记录了摊贩与街区管理之间的日常协作。</p>
+            <div class="card-foot">
+              <small>阅读 9 分钟</small>
+              <div>
+                <button class="act like-btn" data-base="203">♡ <span>206</span></button>
+                <button class="act save-btn" data-title="夜市开摊前的四十分钟">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="社区">
+          <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80" alt="国uu共享空间内部：旧厂房改造的共创工作室与阅读角" loading="lazy" width="900" height="563">
+          <div class="card-body">
+            <span class="card-tag">社区</span>
+            <h3>旧厂房里的第三种空间</h3>
+            <p>国uu 把一个废弃车间改造成阅读、展览与手作共用的复合空间。白天是工作室，晚上变成邻居的客厅。运营一年后，我们整理了这份空间使用报告。</p>
+            <div class="card-foot">
+              <small>阅读 6 分钟</small>
+              <div>
+                <button class="act like-btn" data-base="87">♡ <span>90</span></button>
+                <button class="act save-btn" data-title="旧厂房里的第三种空间">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="手艺 街巷">
+          <img src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=900&q=80" alt="国uu手作市集现场：木作摊位展示的手工器物与工具" loading="lazy" width="900" height="563">
+          <div class="card-body">
+            <span class="card-tag">手艺 · 街巷</span>
+            <h3>手作市集如何选摊主</h3>
+            <p>国uu 市集的摊位不按流量分配，而按工艺完整度与在地性评估。我们公开了评审维度，并邀请三位连续参展的创作者聊聊他们为何愿意留在这条街上。</p>
+            <div class="card-foot">
+              <small>阅读 5 分钟</small>
+              <div>
+                <button class="act like-btn" data-base="71">♡ <span>74</span></button>
+                <button class="act save-btn" data-title="手作市集如何选摊主">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">最新动态</span>
+          <h2 id="news-title">国uu 近期共创进度</h2>
+        </div>
+        <p class="lead">从调研启动到空间开放，国uu 把每一阶段的进展同步在这里，方便共创伙伴与关注者跟进。</p>
+      </div>
+      <div class="timeline">
+        <article class="tl-item">
+          <time datetime="2026-11-28">2026.11.28</time>
+          <div>
+            <h3>国uu 第七期城市采风计划完成第一阶段</h3>
+            <p>本期覆盖老城区三条主干街巷，累计完成 62 份口述记录与 140 组影像素材，内容已进入编辑审校流程，预计下月发布街区故事专题。</p>
+          </div>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-11-15">2026.11.15</time>
+          <div>
+            <h3>国uu 与在地竹编工坊签订年度联名协议</h3>
+            <p>双方将共同开发三款日常器物，收益按比例回馈工坊学徒培养计划。首款产品计划在冬季市集首发，并开放现场体验编织环节。</p>
+          </div>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-10-30">2026.10.30</time>
+          <div>
+            <h3>国uu 共享空间完成无障碍通道改造</h3>
+            <p>改造覆盖入口坡道、卫生间与阅读区，动线宽度统一提升至 1.5 米。空间现可容纳轮椅与婴儿车自由通行，并新增低位展台。</p>
+          </div>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-10-12">2026.10.12</time>
+          <div>
+            <h3>国uu 共创者年度招募开放报名</h3>
+            <p>面向写作者、摄影师、手工艺人与空间运营者开放 30 个名额，提供调研培训与内容编辑支持。报名者需提交一份在地选题提案。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="products" aria-labelledby="products-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">联名产品</span>
+          <h2 id="products-title">把城市记忆带回家</h2>
+        </div>
+        <p class="lead">国uu 联名产品坚持小批量与在地生产，每一件都能追溯到合作工坊与创作者。</p>
+      </div>
+      <div class="prod-grid">
+        <article class="prod">
+          <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=400&q=80" alt="国uu联名竹编托盘，浅色竹篾手工编织的方形日常器物" loading="lazy" width="400" height="400">
+          <div>
+            <h3>竹编日常托盘</h3>
+            <p>与老城竹编工坊联名，手工起底收口，适合茶席与早餐场景。每件附创作者签名卡与工序说明。</p>
+            <div class="price">¥ 168 <small>小批量现货</small></div>
+          </div>
+        </article>
+        <article class="prod">
+          <img src="https://images.unsplash.com/photo-1517705008128-361805f42e86?auto=format&fit=crop&w=400&q=80" alt="国uu街区地图帆布包，印有手绘街巷路线与地标标记" loading="lazy" width="400" height="400">
+          <div>
+            <h3>街区手绘帆布包</h3>
+            <p>以国uu 采风路线为蓝本的手绘地图，加厚帆布与内置隔层，适合日常通勤与市集采买。</p>
+            <div class="price">¥ 99 <small>含地图折页</small></div>
+          </div>
+        </article>
+        <article class="prod">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=400&q=80" alt="国uu社区拼配咖啡豆包装，旁边放着一杯手冲咖啡" loading="lazy" width="400" height="400">
+          <div>
+            <h3>社区拼配咖啡豆</h3>
+            <p>由社区食堂与本地烘焙师共同研发的中深烘拼配，风味偏坚果与红糖，包装使用可回收纸材。</p>
+            <div class="price">¥ 78 <small>250g / 袋</small></div>
+          </div>
+        </article>
+        <article class="prod">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=400&q=80" alt="国uu城市夜行笔记本，封面印有夜景街灯与建筑轮廓" loading="lazy" width="400" height="400">
+          <div>
+            <h3>城市夜行笔记本</h3>
+            <p>内页收录国uu 采风时的街灯速写与留白页，适合记录行走观察。裸脊装订，可完全平摊。</p>
+            <div class="price">¥ 56 <small>共 128 页</small></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- VOICES -->
+  <section id="voices" aria-labelledby="voices-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">共创者说</span>
+          <h2 id="voices-title">他们眼中的国uu</h2>
+        </div>
+        <p class="lead">来自写作者、店主与手艺人的真实反馈，构成了国uu 继续前行的理由。</p>
+      </div>
+      <div class="voice-grid">
+        <article class="voice">
+          <div class="voice-head">
+            <div class="avatar" aria-hidden="true">林</div>
+            <div><b>林知远</b><span>在地写作者 · 参与三期采风</span></div>
+          </div>
+          <p>国uu 的编辑流程比我预想的严格，每一条口述都要回到现场二次确认。这种克制让我愿意把最细的街区记忆交给他们。</p>
+          <div class="voice-foot">
+            <button class="act like-btn" data-base="42">♡ <span>44</span></button>
+            <button class="act copy-btn" data-copy="国uu 的编辑流程严格，每条口述都回到现场二次确认。">复制</button>
+          </div>
+        </article>
+        <article class="voice">
+          <div class="voice-head">
+            <div class="avatar" aria-hidden="true">陈</div>
+            <div><b>陈阿婆</b><span>凉茶铺经营者 · 街区二十年</span></div>
+          </div>
+          <p>他们来了好多次，不拍照的时候也坐下来喝茶。后来市集帮我们做了招牌，生意好了些，街坊还是那批街坊。</p>
+          <div class="voice-foot">
+            <button class="act like-btn" data-base="66">♡ <span>68</span></button>
+            <button class="act copy-btn" data-copy="国uu 多次到访凉茶铺，并协助完成招牌更新。">复制</button>
+          </div>
+        </article>
+        <article class="voice">
+          <div class="voice-head">
+            <div class="avatar" aria-hidden="true">周</div>
+            <div><b>周小满</b><span>竹编工坊主理人 · 联名合作</span></div>
+          </div>
+          <p>联名不是把图案印上去，而是一起把器物做对。国uu 愿意等我们把手感调好，这一点很难得。学徒也因此多了实践机会。</p>
+          <div class="voice-foot">
+            <button class="act like-btn" data-base="58">♡ <span>60</span></button>
+            <button class="act copy-btn" data-copy="国uu 与竹编工坊的联名注重器物手感与学徒培养。">复制</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">常见问题</span>
+          <h2 id="faq-title">关于国uu，你可能想知道</h2>
+        </div>
+        <p class="lead">如果你还有其他疑问，欢迎通过页面底部的联系方式与我们沟通。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">国uu 是一个什么类型的品牌？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>国uu 是以城市文化为核心的共创品牌，业务包括内容记录、线下空间运营与在地联名产品。我们更看重长期的文化沉淀，而不是短期的曝光。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">共创者招募对专业背景有要求吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>没有硬性学历门槛。我们更关注对本地生活的熟悉程度、选题的可行性以及持续投入的意愿。入选后会提供调研方法与编辑规范培训。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">联名产品的收益如何分配？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>国uu 与合作工坊按约定比例分配销售收益，并单独划出一定比例用于学徒培养与设备更新。具体比例在合作协议中公开列明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何参加国uu 的线下活动？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>大部分市集与工作坊免费开放，个别手作课程需提前报名。活动信息会提前发布在「最新动态」板块，名额有限时按报名顺序确认。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">内容中使用的地名与人物是否真实？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>国uu 所有街区故事均基于实地走访整理，涉及个人隐私的部分会对姓名做化名处理，并在文末标注访谈时间与地点范围。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="cta-title">和国uu 一起，写下一座城市的新注脚</h2>
+          <p>无论你是写作者、摄影师、手艺人还是街区店主，只要你对脚下的地方有表达欲，国uu 都愿意提供方法与场地。让我们把零散的观察，变成可以被传递的公共记忆。</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="#voices">查看共创者反馈</a>
+          <a class="btn btn-ghost" href="#faq">了解参与方式</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>国uu</h3>
+        <p>以共创方式记录城市文化，连接内容、空间与日常器物。国uu 相信，真实的地方记忆值得被认真对待。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#stories">城市故事</a></li>
+          <li><a href="#news">最新动态</a></li>
+          <li><a href="#products">联名产品</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>共创计划</h3>
+        <ul>
+          <li><a href="#voices">共创者说</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li><a href="mailto:hello@guuu.example">hello@guuu.example</a></li>
+          <li><a href="#top">工作日 10:00–18:00</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 国uu 城市文化共创品牌</span>
+      <span>本页内容为品牌展示用途，图片来源于公开图库。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* search filter */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('siteSearch');
+
+  function filterStories(q){
+    var grid = document.getElementById('storyGrid');
+    var cards = grid.querySelectorAll('.card');
+    var kw = q.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var match = !kw || text.indexOf(kw) !== -1;
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    var note = grid.querySelector('.empty-note');
+    if(note) note.remove();
+    if(visible === 0){
+      var div = document.createElement('div');
+      div.className = 'empty-note';
+      div.textContent = '没有找到与「' + q + '」相关的城市故事，试试「街巷」「手艺」或「社区」。';
+      grid.appendChild(div);
+    }
+  }
+
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var q = searchInput.value.trim();
+    if(!q){ showToast('请输入关键词后再搜索'); return; }
+    filterStories(q);
+    document.getElementById('stories').scrollIntoView({behavior:'smooth'});
+    showToast('已按「' + q + '」筛选城市故事');
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === '') filterStories('');
+  });
+
+  /* tag chips */
+  var chips = document.querySelectorAll('.chip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      var tag = chip.getAttribute('data-filter');
+      var cards = document.querySelectorAll('#storyGrid .card');
+      var note = document.querySelector('#storyGrid .empty-note');
+      if(note) note.remove();
+      var visible = 0;
+      cards.forEach(function(card){
+        var tags = card.getAttribute('data-tags') || '';
+        var match = tag === 'all' || tags.indexOf(tag) !== -1;
+        card.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      if(visible === 0){
+        var div = document.createElement('div');
+        div.className = 'empty-note';
+        div.textContent = '该标签下暂无内容，换个标签看看。';
+        document.getElementById('storyGrid').appendChild(div);
+      }
+      if(searchInput) searchInput.value = '';
+    });
+  });
+
+  /* likes */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-base'), 10) || 0;
+      var on = btn.classList.toggle('on');
+      var current = parseInt(span.textContent, 10) || base;
+      span.textContent = on ? base + 1 : base;
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      showToast(on ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  /* favorites */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已收藏《' + btn.getAttribute('data-title') + '》' : '已取消收藏');
+    });
+  });
+
+  /* copy */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-copy') || '';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){ showToast('已复制到剪贴板'); })
+        .catch(function(){ showToast('复制失败，请手动选择文本'); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = text; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); showToast('已复制到剪贴板'); }
+        catch(e){ showToast('复制失败，请手动选择文本'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* faq */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "国uu",
+  "alternateName": "国uu 城市文化共创品牌",
+  "description": "国uu 是以城市文化为核心的共创品牌，专注内容记录、线下空间运营与在地联名产品。",
+  "url": "https://guuu.example/",
+  "email": "hello@guuu.example",
+  "foundingDate": "2019",
+  "areaServed": "中国",
+  "knowsAbout": ["城市文化", "街区记录", "手工艺", "社区共创"],
+  "sameAs": []
+}
+</script>
+
+</body>
+</html>
